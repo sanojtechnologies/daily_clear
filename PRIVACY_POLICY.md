@@ -1,6 +1,6 @@
 # Privacy Policy for Daily Clear
 
-**Last Updated**: November 13, 2026
+**Last Updated**: November 25, 2026
 **Published by**: Sanoj Technologies
 
 ## Summary
@@ -17,8 +17,9 @@ Daily Clear saves the following on your phone, so you can continue where you lef
 - **Streaks**: your current streak and your best streak
 - **A puzzle in progress**: the pieces you have placed so far and your undo count
 - **Practice**: how many practice puzzles you have solved at each level, and which one comes next
-- **Settings**: sound and vibration on or off, dark or light theme, and whether you have seen the "How to play" lesson
-- **Ads removed**: a note that you have bought "Remove ads", so it keeps working with no connection
+- **Missed days**: for a daily puzzle you play after its day (the last 7 days for everyone; every past day for a Supporter), whether you solved it, how many undos you used, and the pieces placed so far in one you have started. These are kept apart from your daily results and never change your streak
+- **Settings**: sound and vibration on or off, dark or light theme, whether to warn you when a puzzle can no longer be solved, whether you have seen the "How to play" lesson, whether the one-time Supporter invitation has been shown, whether the game has asked Google Play to show its rating prompt, the day the game last made one of its one-time requests (the rating prompt, the reminder offer or the Supporter invitation), and, if you use the daily reminder, that it is on, the time you chose, and that it has been offered to you
+- **Supporter**: a note that you have bought "Supporter" (called "Remove ads" before), so it keeps working with no connection
 - **Last ad**: when the last ad was shown, and the day of the last ad after a daily puzzle, so the limits on ads hold after you close the game
 
 None of this is uploaded or sent to us.
@@ -33,7 +34,7 @@ The game shows an occasional full-screen ad served by Google AdMob, a Google ser
 
 - An ad can appear only after you have solved a puzzle and tapped to move on, never while you are playing
 - After the daily puzzle: at most one ad a day, shown as you leave the result of a daily puzzle you solved, and none on the first three days you play
-- After practice puzzles: none in the first three minutes after you open the game, and none until you have finished more than two puzzles
+- After practice puzzles and missed days played later: none in the first three minutes after you open the game, and none until you have finished more than two puzzles
 - No more than one ad every three minutes, whichever kind it is
 - Never after you give up, watch a solution or leave a puzzle unfinished
 
@@ -58,15 +59,23 @@ Ads need an internet connection. Playing the game never does.
 
 ## Removing ads (one-time purchase)
 
-You can pay once to remove ads for good. The purchase is optional and nothing else in the game is sold.
+You can pay once to become a Supporter: ads are removed for good, and every past daily puzzle you missed can be played, not only the last 7 days. This is the same purchase that was called "Remove ads" before; anyone who bought that has all of it. The purchase is optional and nothing else in the game is sold.
 
 - **Who handles the payment:** Google Play. We never receive or see your card details, billing address or any other payment information.
-- **What we can see:** nothing on any server of ours. Inside the game, on your phone, Google Play tells the game whether "Remove ads" is owned.
+- **What we can see:** nothing on any server of ours. Inside the game, on your phone, Google Play tells the game whether "Supporter" is owned.
 - **Your Google account:** Google Play records the purchase against your Google account, so **Restore purchase** in Settings brings it back on a new or reset phone signed in to the same account.
 - **Once ads are removed:** the game stops loading Google's ads software for you and requests no ads.
 - **Refunds:** are handled by Google Play under its refund policy. If a purchase is refunded, ads return.
 
 Google processes purchases under its own privacy policy: https://policies.google.com/privacy
+
+## Daily reminder
+
+The game can remind you once a day that the daily puzzle is waiting. It is off unless you turn it on, in Settings or from a one-time offer on the home screen, and you choose the time. Your phone makes the reminder itself: the game hands Android a list of times for the next 7 days and one line of text, and nothing is sent to us or to anyone else. There is no reminder on a day you have already played, and if you do not open the game for a week the reminders stop by themselves. Turning it off removes every planned reminder.
+
+## Rating the game
+
+Once, after you have solved a daily puzzle on a streak of three days or more, the game may ask Google Play to show its own rating prompt. Google Play decides whether to show it and handles anything you enter. The game is never told whether the prompt appeared or whether you rated, and it keeps only a note on your device that it has asked, so it does not ask again.
 
 ## Sharing
 
@@ -78,9 +87,11 @@ When you tap **Share** after a daily puzzle, the game opens your phone's share m
 - **Advertising ID and ad services**: used by Google's ads SDK, as described above
 - **Vibrate**: for the optional tap feedback, which you can switch off in Settings
 - **Wake lock and foreground service**: added by Google's ads SDK and its supporting libraries
-- **Billing**: for the optional "Remove ads" purchase through Google Play
+- **Billing**: for the optional "Supporter" purchase through Google Play
+- **Notifications**: for the optional daily reminder. Android asks you to allow this, and only when you turn the reminder on
+- **Run after the phone restarts**: so a reminder you have planned still arrives after a restart
 
-None of these shows a permission prompt. The game does not use your location, contacts, camera, microphone, files or notifications.
+Only the notifications permission shows a prompt, and only if you turn the daily reminder on. The game does not use your location, contacts, camera, microphone or files.
 
 ## Children
 
