@@ -1,6 +1,6 @@
 # Terms of Service for Daily Clear
 
-**Last Updated**: November 25, 2026  
+**Last Updated**: November 26, 2026  
 **Published by**: Sanoj Technologies
 
 ## 1. Acceptance of Terms
@@ -35,8 +35,8 @@ You may NOT:
 
 ## 6. Free Game, Ads and One Optional Purchase
 
-- **The game is free:** the daily puzzle, all practice levels, streaks, statistics and the daily puzzles you missed in the last 7 days are included at no cost. The only thing a payment opens is described under Supporter below: missed daily puzzles older than 7 days.
-- **Ads:** the App's income is an occasional full-screen ad provided by Google AdMob. An ad can appear only after you have solved a puzzle and tapped to move on, never during a puzzle, and no more than once every three minutes. After the daily puzzle there is at most one ad a day, shown as you leave the result of a daily puzzle you solved, and none on the first three days you play. After practice puzzles, and after a missed daily puzzle played later, there is none in the first three minutes after you open the App, and none until you have finished more than two puzzles.
+- **The game is free:** the daily puzzle, all practice levels, the whole puzzle path, streaks, statistics and the daily puzzles you missed in the last 7 days are included at no cost. The only thing a payment opens is described under Supporter below: missed daily puzzles older than 7 days.
+- **Ads:** the App's income is an occasional full-screen ad provided by Google AdMob. An ad can appear only after you have solved a puzzle and tapped to move on, never during a puzzle, and no more than once every three minutes. After the daily puzzle there is at most one ad a day, shown as you leave the result of a daily puzzle you solved, and none on the first three days you play. After practice puzzles, after a missed daily puzzle played later, and after puzzles on the puzzle path, there is none in the first three minutes after you open the App, and none until you have finished more than two puzzles.
 - **Never as a penalty:** no ad is shown because you gave up, watched a solution or left a puzzle unfinished, and no ad offers a second chance or an advantage.
 - **Failed ads:** if an ad cannot be shown, for example with no internet connection, the App simply carries on.
 - **Supporter:** the App offers one optional, one-time in-app purchase, "Supporter" (called "Remove ads" before), which permanently stops ads for the Google account that bought it and lets that account play every past daily puzzle it missed, not only the last 7 days. It is not a subscription and is never charged again. It changes nothing else in the game: puzzles played later never count towards a streak or the stats. Anyone who bought "Remove ads" has all of this at no further cost.

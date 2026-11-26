@@ -1,6 +1,6 @@
 # Privacy Policy for Daily Clear
 
-**Last Updated**: November 25, 2026
+**Last Updated**: November 26, 2026
 **Published by**: Sanoj Technologies
 
 ## Summary
@@ -18,7 +18,8 @@ Daily Clear saves the following on your phone, so you can continue where you lef
 - **A puzzle in progress**: the pieces you have placed so far and your undo count
 - **Practice**: how many practice puzzles you have solved at each level, and which one comes next
 - **Missed days**: for a daily puzzle you play after its day (the last 7 days for everyone; every past day for a Supporter), whether you solved it, how many undos you used, and the pieces placed so far in one you have started. These are kept apart from your daily results and never change your streak
-- **Settings**: sound and vibration on or off, dark or light theme, whether to warn you when a puzzle can no longer be solved, whether you have seen the "How to play" lesson, whether the one-time Supporter invitation has been shown, whether the game has asked Google Play to show its rating prompt, the day the game last made one of its one-time requests (the rating prompt, the reminder offer or the Supporter invitation), and, if you use the daily reminder, that it is on, the time you chose, and that it has been offered to you
+- **Puzzle path**: for each puzzle on the puzzle path that you have solved, the fewest undos you used (its stars are worked out from that), and the pieces placed so far in one you have started. These are kept apart from your daily results too and never change your streak
+- **Settings**: sound and vibration on or off, dark or light theme, the board colours you chose, whether to warn you when a puzzle can no longer be solved, whether you have seen the "How to play" lesson, whether the one-time Supporter invitation has been shown, whether the game has asked Google Play to show its rating prompt, the day the game last made one of its one-time requests (the rating prompt, the reminder offer or the Supporter invitation), and, if you use the daily reminder, that it is on, the time you chose, and that it has been offered to you
 - **Supporter**: a note that you have bought "Supporter" (called "Remove ads" before), so it keeps working with no connection
 - **Last ad**: when the last ad was shown, and the day of the last ad after a daily puzzle, so the limits on ads hold after you close the game
 
@@ -34,7 +35,7 @@ The game shows an occasional full-screen ad served by Google AdMob, a Google ser
 
 - An ad can appear only after you have solved a puzzle and tapped to move on, never while you are playing
 - After the daily puzzle: at most one ad a day, shown as you leave the result of a daily puzzle you solved, and none on the first three days you play
-- After practice puzzles and missed days played later: none in the first three minutes after you open the game, and none until you have finished more than two puzzles
+- After practice puzzles, missed days played later and puzzles on the puzzle path: none in the first three minutes after you open the game, and none until you have finished more than two puzzles
 - No more than one ad every three minutes, whichever kind it is
 - Never after you give up, watch a solution or leave a puzzle unfinished
 
