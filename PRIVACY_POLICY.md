@@ -1,13 +1,13 @@
 # Privacy Policy for Daily Clear
 
-**Last Updated**: November 27, 2026
+**Last Updated**: November 28, 2026
 **Published by**: Sanoj Technologies
 
 ## Summary
 
 Daily Clear is a daily block puzzle: place every piece so the board ends up empty. Your progress is saved on your phone only. There are no accounts, and no servers of ours receive your data.
 
-The game is free. Its income is an occasional ad from Google AdMob, shown between puzzles, and one optional one-time purchase that removes ads for good. Google's ad software collects some device data to show and measure ads, as described below.
+The game is free. Its income is an occasional ad from Google AdMob, shown between puzzles or, only when you ask for one, for a hint, and one optional one-time purchase that removes ads for good. Google's ad software collects some device data to show and measure ads, as described below.
 
 ## Your game data stays on your device
 
@@ -18,8 +18,9 @@ Daily Clear saves the following on your phone, so you can continue where you lef
 - **A puzzle in progress**: the pieces you have placed so far and your undo count
 - **Practice**: how many practice puzzles you have solved at each level, and which one comes next
 - **Missed days**: for a daily puzzle you play after its day (the last 7 days for everyone; every past day for a Supporter), whether you solved it, how many undos you used, and the pieces placed so far in one you have started. These are kept apart from your daily results and never change your streak
-- **Puzzle path**: for each puzzle on the puzzle path that you have solved, the fewest undos you used (its stars are worked out from that), and the pieces placed so far in one you have started. These are kept apart from your daily results too and never change your streak
+- **Puzzle path**: for each puzzle on the puzzle path that you have solved, the fewest undos you used (its stars are worked out from that), and the pieces placed so far in one you have started, and which puzzles had their solution shown (a solve after that earns one star at most). These are kept apart from your daily results too and never change your streak
 - **Clear Sprint** (from the version that has it): your best score in the optional 2-minute mode (the most boards you emptied in one run), the day you set it, and how many runs you have played. Kept apart from your daily results; it never changes your streak or your stars
+- **Points**: kept in their own record: the points you hold, the points each puzzle earned, the points from Clear Sprint and the points spent on hints
 - **Settings**: sound and vibration on or off, dark or light theme, the board colours you chose, whether to warn you when a puzzle can no longer be solved, whether you have seen the "How to play" lesson, whether the one-time Supporter invitation has been shown, whether the game has asked Google Play to show its rating prompt, the day the game last made one of its one-time requests (the rating prompt, the reminder offer or the Supporter invitation), and, if you use the daily reminder, that it is on, the time you chose, and that it has been offered to you
 - **Supporter**: a note that you have bought "Supporter" (called "Remove ads" before), so it keeps working with no connection
 - **Last ad**: when the last ad was shown, and the day of the last ad after a daily puzzle, so the limits on ads hold after you close the game
@@ -35,14 +36,16 @@ None of this is uploaded or sent to us.
 
 The game shows an occasional full-screen ad served by Google AdMob, a Google service. The rules it follows:
 
-- An ad can appear only after you have solved a puzzle and tapped to move on, never while you are playing
+- Apart from the hint ad below, an ad can appear only after you have solved a puzzle and tapped to move on, never while you are playing
 - After the daily puzzle: at most one ad a day, shown as you leave the result of a daily puzzle you solved, and none on the first three days you play
 - After practice puzzles, missed days played later and puzzles on the puzzle path: none in the first three minutes after you open the game, and none until you have finished more than two puzzles
 - After Clear Sprint: only as you tap Play again after a run in which you emptied at least one board, by the same rules as practice puzzles; never after a run in which you emptied none, and never as you leave
 - No more than one ad every three minutes, whichever kind it is
-- Never after you give up, watch a solution or leave a puzzle unfinished
+- Never after you give up, watch a solution or leave a puzzle unfinished, and never because you did badly. No ad is ever needed to carry on
 
 If no ad is ready, for example with no internet connection, the game simply carries on.
+
+**Points and the hint ad**: the game gives points for solving puzzles: 10 for a solved daily, puzzle path or practice puzzle (each puzzle once), 5 more for three stars, and 1 for each board emptied in a Clear Sprint run. A hint costs 30 points and shows where one remaining piece goes. Points are kept only on your phone and cannot be bought. If you have not removed ads and do not have enough points for a hint, you can choose to watch an ad (a Google AdMob rewarded ad) to get that one hint. It is shown only after you tap to watch it, never by itself, and the hint is given when the ad finishes. With no internet connection or no ad ready, nothing is shown and nothing is spent. This is the only ad tied to help, and it follows the same consent and the same data collection by Google described below.
 
 To show ads, measure them and prevent fraud, Google's Mobile Ads SDK collects and shares the following automatically:
 
@@ -68,7 +71,7 @@ You can pay once to become a Supporter: ads are removed for good, and every past
 - **Who handles the payment:** Google Play. We never receive or see your card details, billing address or any other payment information.
 - **What we can see:** nothing on any server of ours. Inside the game, on your phone, Google Play tells the game whether "Supporter" is owned.
 - **Your Google account:** Google Play records the purchase against your Google account, so **Restore purchase** in Settings brings it back on a new or reset phone signed in to the same account.
-- **Once ads are removed:** the game stops loading Google's ads software for you and requests no ads.
+- **Once ads are removed:** the game stops loading Google's ads software for you and requests no ads. You never see an ad, including for a hint: when you are out of points, a hint is free.
 - **Refunds:** are handled by Google Play under its refund policy. If a purchase is refunded, ads return.
 
 Google processes purchases under its own privacy policy: https://policies.google.com/privacy
