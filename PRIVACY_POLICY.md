@@ -1,6 +1,6 @@
 # Privacy Policy for Daily Clear
 
-**Last Updated**: November 26, 2026
+**Last Updated**: November 27, 2026
 **Published by**: Sanoj Technologies
 
 ## Summary
@@ -19,9 +19,11 @@ Daily Clear saves the following on your phone, so you can continue where you lef
 - **Practice**: how many practice puzzles you have solved at each level, and which one comes next
 - **Missed days**: for a daily puzzle you play after its day (the last 7 days for everyone; every past day for a Supporter), whether you solved it, how many undos you used, and the pieces placed so far in one you have started. These are kept apart from your daily results and never change your streak
 - **Puzzle path**: for each puzzle on the puzzle path that you have solved, the fewest undos you used (its stars are worked out from that), and the pieces placed so far in one you have started. These are kept apart from your daily results too and never change your streak
+- **Clear Sprint** (from the version that has it): your best score in the optional 2-minute mode (the most boards you emptied in one run), the day you set it, and how many runs you have played. Kept apart from your daily results; it never changes your streak or your stars
 - **Settings**: sound and vibration on or off, dark or light theme, the board colours you chose, whether to warn you when a puzzle can no longer be solved, whether you have seen the "How to play" lesson, whether the one-time Supporter invitation has been shown, whether the game has asked Google Play to show its rating prompt, the day the game last made one of its one-time requests (the rating prompt, the reminder offer or the Supporter invitation), and, if you use the daily reminder, that it is on, the time you chose, and that it has been offered to you
 - **Supporter**: a note that you have bought "Supporter" (called "Remove ads" before), so it keeps working with no connection
 - **Last ad**: when the last ad was shown, and the day of the last ad after a daily puzzle, so the limits on ads hold after you close the game
+- **Error notes**: the last few errors in the game's own code, each with when it happened, the game version and where in the code it was. They never include your puzzles or anything about you, stay on your phone, and are never sent to us or to anyone else
 
 None of this is uploaded or sent to us.
 
