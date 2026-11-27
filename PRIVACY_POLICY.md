@@ -38,6 +38,7 @@ The game shows an occasional full-screen ad served by Google AdMob, a Google ser
 - An ad can appear only after you have solved a puzzle and tapped to move on, never while you are playing
 - After the daily puzzle: at most one ad a day, shown as you leave the result of a daily puzzle you solved, and none on the first three days you play
 - After practice puzzles, missed days played later and puzzles on the puzzle path: none in the first three minutes after you open the game, and none until you have finished more than two puzzles
+- After Clear Sprint: only as you tap Play again after a run in which you emptied at least one board, by the same rules as practice puzzles; never after a run in which you emptied none, and never as you leave
 - No more than one ad every three minutes, whichever kind it is
 - Never after you give up, watch a solution or leave a puzzle unfinished
 
