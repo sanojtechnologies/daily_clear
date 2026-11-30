@@ -1,6 +1,6 @@
 # Privacy Policy for Daily Clear
 
-**Last Updated**: November 28, 2026
+**Last Updated**: November 30, 2026
 **Published by**: Sanoj Technologies
 
 ## Summary
@@ -88,6 +88,8 @@ Once, after you have solved a daily puzzle on a streak of three days or more, th
 
 When you tap **Share** after a daily puzzle, the game opens your phone's share menu with a short text: the puzzle number, your result with its stars, your streak, a picture of the starting board, which is the same for every player, and a link to the game's page on Google Play. It never includes your moves or the solution. If no share menu is available, the text is copied to your clipboard instead. Nothing is shared unless you choose an app and send it.
 
+When you send a friend a challenge, the text holds the challenge code and a link to the game's page on Google Play that carries the same code. If your friend installs the game from that link, Google Play tells the game, on its very first start, which link it was installed from, so the code is filled in for them. This is read on the phone only, is not stored, and is never sent to us or to anyone else.
+
 ## Permissions
 
 - **Internet and network state**: for ads only
@@ -97,6 +99,7 @@ When you tap **Share** after a daily puzzle, the game opens your phone's share m
 - **Billing**: for the optional "Supporter" purchase through Google Play
 - **Notifications**: for the optional daily reminder. Android asks you to allow this, and only when you turn the reminder on
 - **Run after the phone restarts**: so a reminder you have planned still arrives after a restart
+- **Install referrer**: lets the game ask Google Play, on its first start only, which link it was installed from, so a friend's challenge code can be filled in
 
 Only the notifications permission shows a prompt, and only if you turn the daily reminder on. The game does not use your location, contacts, camera, microphone or files.
 
