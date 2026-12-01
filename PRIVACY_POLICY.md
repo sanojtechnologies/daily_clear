@@ -1,11 +1,11 @@
 # Privacy Policy for Daily Clear
 
-**Last Updated**: November 30, 2026
+**Last Updated**: December 1, 2026
 **Published by**: Sanoj Technologies
 
 ## Summary
 
-Daily Clear is a daily block puzzle: place every piece so the board ends up empty. Your progress is saved on your phone only. There are no accounts, and no servers of ours receive your data.
+Daily Clear is a daily block puzzle: place every piece so the board ends up empty. Your progress is saved on your phone only, and there are no accounts. Outside Europe, the UK and Switzerland, the game sends a few statistics about play and its crash reports to Google Firebase, as described below.
 
 The game is free. Its income is an occasional ad from Google AdMob, shown between puzzles or, only when you ask for one, for a hint, and one optional one-time purchase that removes ads for good. Google's ad software collects some device data to show and measure ads, as described below.
 
@@ -24,13 +24,24 @@ Daily Clear saves the following on your phone, so you can continue where you lef
 - **Settings**: sound, music and vibration on or off, dark or light theme, the board colours you chose, whether to warn you when a puzzle can no longer be solved, whether you have seen the "How to play" lesson, whether the one-time Supporter invitation has been shown, whether the game has asked Google Play to show its rating prompt, the day the game last made one of its one-time requests (the rating prompt, the reminder offer or the Supporter invitation), and, if you use the daily reminder, that it is on, the time you chose, and that it has been offered to you
 - **Supporter**: a note that you have bought "Supporter" (called "Remove ads" before), so it keeps working with no connection
 - **Last ad**: when the last ad was shown, and the day of the last ad after a daily puzzle, so the limits on ads hold after you close the game
-- **Error notes**: the last few errors in the game's own code, each with when it happened, the game version and where in the code it was. They never include your puzzles or anything about you, stay on your phone, and are never sent to us or to anyone else
+- **Error notes**: the last few errors in the game's own code, each with when it happened, the game version and where in the code it was. They never include your puzzles or anything about you. They are kept on your phone, and also go into the crash reports described below where those are sent
 
-None of this is uploaded or sent to us.
+None of this is uploaded, except the error notes, which go into the crash reports described under Game statistics and crash reports.
 
 - **Clearing the game's storage (in your phone's app settings):** erases everything the game stored on this phone.
 - **Uninstalling:** removes everything the game stored.
 - **Phone backup:** if you use your phone's own backup (for example Android backup to your Google account), your phone may restore this progress on a new or reset device. That backup is handled by your phone and Google, not by us.
+
+## Game statistics and crash reports (Google Firebase)
+
+So we can see where new players get stuck and fix what breaks, the game sends a few statistics and its crash reports to Google Firebase (Google Analytics for Firebase and Firebase Crashlytics), Google services. This happens only where Google's ad consent check says no consent form applies, which is outside the European Economic Area, the UK and Switzerland.
+
+- **The game's own statistics**: that the "How to play" lesson started, and whether it was finished or skipped; and for each puzzle or Clear Sprint run, the kind of puzzle (daily, puzzle path, practice or sprint), whether it was your first, whether it was solved or left, and how many undos, hints and stars it took
+- **What Firebase records by itself**: when the game is first opened, updated or removed, or its storage is cleared, your sessions and time in the game, the screen in use, errors, a Supporter purchase, and, through Google's ad software in the same app, ad requests, views and taps
+- **Crash reports**: what went wrong in the game's code (including the error notes above), the game version, and your phone's model and Android version
+- **Identifiers**: Firebase ties these together with a random ID it makes for this install of the game, and estimates your country from your IP address. Your advertising ID, your Android ID, your name and your puzzles are never sent
+
+None of this is used to choose or personalise ads, it is not linked to our ads account, and we do not sell or share it. Firebase keeps the statistics for 2 months and then deletes them. In the European Economic Area, the UK and Switzerland, for a Supporter, and whenever the game cannot check (for example with no internet connection), nothing is sent. This data is encrypted in transit and processed by Google under its privacy policy: https://policies.google.com/privacy
 
 ## Advertising (Google AdMob)
 
@@ -109,7 +120,7 @@ The game is not directed at children under 13, and we do not knowingly collect p
 
 ## Your rights
 
-We do not hold personal data about you on any server, so there is nothing for us to access, correct or delete. Your on-device data is under your control, as described above. For data processed by Google for advertising or purchases, see Google's privacy policy and controls.
+We hold no account or name for you. The game statistics and crash reports above are kept by Google Firebase for us under a random ID for your install, which we cannot link to you, and are deleted after 2 months; uninstalling the game stops them. Your on-device data is under your control, as described above. For data processed by Google for advertising or purchases, see Google's privacy policy and controls.
 
 For users in the EU/UK (GDPR) and California (CCPA): we do not sell personal information. Advertising data is processed by Google as described above.
 
