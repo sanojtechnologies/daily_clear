@@ -1,6 +1,6 @@
 # Privacy Policy for Daily Clear
 
-**Last Updated**: December 1, 2026
+**Last Updated**: December 9, 2026
 **Published by**: Sanoj Technologies
 
 ## Summary
@@ -101,6 +101,10 @@ When you tap **Share** after a daily puzzle, the game opens your phone's share m
 
 When you send a friend a challenge, the text holds the challenge code and a link to the game's page on Google Play that carries the same code. If your friend installs the game from that link, Google Play tells the game, on its very first start, which link it was installed from, so the code is filled in for them. This is read on the phone only, is not stored, and is never sent to us or to anyone else.
 
+## Feedback
+
+**Send feedback** in Settings opens your own email app with our address and the game version filled in (the subject reads "Daily Clear feedback" and the version number). Nothing else is filled in, and the game itself sends nothing: feedback is only what you choose to send by email. If you send it, we receive your email address and your message, and use them only to reply to you or to fix the game. We keep a feedback email only as long as we need it to reply to you or to fix the game, and we delete it if you ask us to: just write to the same address. If your phone has no email app, the game says so instead.
+
 ## Permissions
 
 - **Internet and network state**: for ads only
@@ -120,7 +124,7 @@ The game is not directed at children under 13, and we do not knowingly collect p
 
 ## Your rights
 
-We hold no account or name for you. The game statistics and crash reports above are kept by Google Firebase for us under a random ID for your install, which we cannot link to you, and are deleted after 2 months; uninstalling the game stops them. Your on-device data is under your control, as described above. For data processed by Google for advertising or purchases, see Google's privacy policy and controls.
+We hold no account or name for you. If you emailed us feedback, you can ask us to delete that email by writing to the contact address below. The game statistics and crash reports above are kept by Google Firebase for us under a random ID for your install, which we cannot link to you, and are deleted after 2 months; uninstalling the game stops them. Your on-device data is under your control, as described above. For data processed by Google for advertising or purchases, see Google's privacy policy and controls.
 
 For users in the EU/UK (GDPR) and California (CCPA): we do not sell personal information. Advertising data is processed by Google as described above.
 
