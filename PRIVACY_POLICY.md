@@ -1,6 +1,6 @@
 # Privacy Policy for Daily Clear
 
-**Last Updated**: December 9, 2026
+**Last Updated**: December 29, 2026
 **Published by**: Sanoj Technologies
 
 ## Summary
@@ -20,7 +20,9 @@ Daily Clear saves the following on your phone, so you can continue where you lef
 - **Missed days**: for a daily puzzle you play after its day (the last 7 days for everyone; every past day for a Supporter), whether you solved it, how many undos you used, and the pieces placed so far in one you have started. These are kept apart from your daily results and never change your streak
 - **Puzzle path**: for each puzzle on the puzzle path that you have solved, the fewest undos you used (its stars are worked out from that), and the pieces placed so far in one you have started, and which puzzles had their solution shown (a solve after that earns one star at most). These are kept apart from your daily results too and never change your streak
 - **Clear Sprint** (from the version that has it): your best score in each kind of the optional sprint mode and each clock length (the most boards you emptied, the most in a row in Calm Sprint, or your fastest Race 10 time), the day each was set, how many runs you have played, the kind you played last, and your score at today’s Today’s Sprint. Kept apart from your daily results; it never changes your streak or your stars
+- **A Calm Sprint run you have not finished**: which boards it plays and how many you have emptied, so you can go on with it
 - **Points**: kept in their own record: the points you hold, the points each puzzle earned, the points from Clear Sprint and the points spent on hints
+- **Hints**: the hints you have had on puzzles you have not finished, so the same hint is not charged twice
 - **Settings**: sound, music and vibration on or off, dark or light theme, the board colours you chose, whether to warn you when a puzzle can no longer be solved, whether you have seen the "How to play" lesson, whether the one-time Supporter invitation has been shown, whether the game has asked Google Play to show its rating prompt, the day the game last made one of its one-time requests (the rating prompt, the reminder offer or the Supporter invitation), and, if you use the daily reminder, that it is on, the time you chose, and that it has been offered to you
 - **Supporter**: a note that you have bought "Supporter" (called "Remove ads" before), so it keeps working with no connection
 - **Last ad**: when the last ad was shown, and the day of the last ad after a daily puzzle, so the limits on ads hold after you close the game
